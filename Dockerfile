@@ -6,7 +6,7 @@ WORKDIR /app
 COPY requirements.lock ./
 RUN pip install --no-cache-dir --require-hashes -r requirements.lock
 
-COPY pyproject.toml README.md Makefile ./
+COPY pyproject.toml README.md SUBMISSION.md Dockerfile Makefile ./
 COPY config ./config
 COPY data ./data
 COPY src ./src

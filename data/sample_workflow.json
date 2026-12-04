@@ -1,0 +1,26 @@
+{
+  "bond": {
+    "bond_id": "P9-DEMO",
+    "dated_date": "2026-01-15",
+    "maturity_date": "2029-01-15",
+    "coupon_frequency": 1,
+    "coupon_rate": 0.08,
+    "face_value": 1000.0,
+    "redemption_per100": 100.0,
+    "day_count": "ACT_ACT_ICMA",
+    "business_day_convention": "UNADJUSTED",
+    "calendar_id": "WEEKENDS_ONLY",
+    "eom": false,
+    "date_generation": "BACKWARD"
+  },
+  "settlement_date": "2026-01-15",
+  "task": "YIELD_TO_PRICE",
+  "yield_input": {
+    "value": 0.10,
+    "compounding": "PERIODIC",
+    "frequency": 1,
+    "discount_day_count": "ACT_ACT_ICMA"
+  },
+  "include_risk": true,
+  "trace": true
+}
