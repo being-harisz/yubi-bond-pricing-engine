@@ -1,0 +1,12 @@
+language: "Python 3.11"
+numeric_type: "float64"
+price_basis: "per_100_face"
+fixed_redemption_per100: 100.0
+settlement_lag_days: 1
+curve_extrapolation: "ERROR"
+curve_interpolation: "LOG_LINEAR_DF"
+include_settlement_date_flows: false
+yield_solver_tolerance: 1e-12
+yield_solver_lower_yield: -0.5
+yield_solver_upper_yield: 5.0
+seed: 20260612

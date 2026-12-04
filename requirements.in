@@ -1,0 +1,9 @@
+numpy
+pydantic>=2
+QuantLib
+PyYAML
+psutil
+pytest
+hypothesis
+pytest-cov
+ruff
